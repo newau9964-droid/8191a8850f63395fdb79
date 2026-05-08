@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Every Friends</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 30px;
+      border: 2px solid white;
+      border-radius: 15px;
+      background-color: #111;
+      box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .members {
+      text-align: left;
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 22px;
+    }
+
+    .members li {
+      margin: 10px 0;
+    }
+
+    .info {
+      margin-top: 30px;
+      font-size: 20px;
+    }
+
+    a {
+      color: #00bfff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 16px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="1000026702.jpg" alt="Every Friends Logo" style="width:150px; margin-bottom:20px; border-radius:20px;">
+
+    <h1>Every Friends</h1>
+    <p>Welcome to my website</p>
+
+    <h2>Members Joined</h2>
+    <ol class="members">
+      <li>Achu</li>
+      <li>Serah</li>
+      <li>Damin</li>
+      <li>Krishna and his sister</li>
+      <li>It's me Alwin</li>
+    </ol>
+
+    <div class="info">
+      <p><strong>About Me:</strong><br>
+      My name is ALWIN ELDHO SAJI. I was born in 2015.</p>
+
+      <p><strong>Contact Number:</strong> 7289 4059</p>
+
+      <p>
+        Visit me at:
+        <a href="https://www.alwinchat.com" target="_blank">
+          www.alwinchat.com
+        </a>
+      </p>
+    </div>
+
+    <footer>
+      © 2026 Every Friends Website
+    </footer>
+  </div>
+</body>
+</html>
